@@ -209,6 +209,20 @@ function normXS(x){
 }
 // 外部專案(ext.json,由 paper_trading/ext_build.py 產生):TEXT4 的 Alpaca 帳戶、TEXT5 的 PBX
 const daysOld = s => { const t = Date.parse(String(s||'').slice(0,10)); return isNaN(t) ? Infinity : (Date.now()-t)/864e5; };
+// 從台北時間 s("YYYY-MM-DD HH:MM")到現在,只算落在 runDays(台北星期幾,0=日)的小時數。
+// TEXT6 美股排程台北週二~週六才跑,週日、週一本來就沒有新資料,不該算成過期。
+function runHoursSince(s, runDays){
+  const m = String(s||'').match(/^(\d{4})-(\d\d)-(\d\d)(?:[ T](\d\d):(\d\d))?/);
+  if(!m) return Infinity;
+  const TZ = 8*36e5, DAY = 864e5, now = Date.now();
+  let t = Date.UTC(+m[1], m[2]-1, +m[3], +(m[4]||0), +(m[5]||0)) - TZ, h = 0;
+  while(t < now){
+    const end = Math.min(Math.floor((t+TZ)/DAY)*DAY + DAY - TZ, now);   // 台北當天 24:00
+    if(runDays.includes(new Date(t+TZ).getUTCDay())) h += (end-t)/36e5;
+    t = end;
+  }
+  return h;
+}
 function normAlpaca(a, src){
   return {key:'a_'+a.id, kind:'alpaca', group:'alp', raw:a, sym:a.sym,
     name:`${a.strategy} · ${a.cur}${a.init>=1000 ? fmt(a.init/1000)+'k' : fmt(a.init)}`, cur:a.cur||'US$',
@@ -226,7 +240,7 @@ function normT6(t, src, us){
     sym:String(t.label||t.id).split('/')[0].trim(),
     name:us ? `S&P 500 · ${fmt(t.slots)} 檔 · Alpaca` : `權值前100 · ${fmt(t.slots)} 檔 · -8% 停損`, cur:us?'US$':'NT$',
     nav:t.equity, day:t.day_ret, tot:t.total_ret, hist:t.hist||[], disabled:false,
-    date:src.source_time, stale:us ? daysOld(src.heartbeat) > 2 : daysOld(src.source_time) > 4, src};
+    date:src.source_time, stale:us ? runHoursSince(src.heartbeat, [2,3,4,5,6]) > 48 : daysOld(src.source_time) > 4, src};
 }
 // main 真錢(data.json 的 live,dash_build.py._live):公開頁面只有百分比,淨值換成「起始 = 100」的指數
 function normLive(l){
