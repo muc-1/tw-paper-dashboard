@@ -1,188 +1,188 @@
 {
- "updated": "2026-12-09 00:07 UTC",
+ "updated": "2026-12-09 01:07 UTC",
  "label": "XS 午夜反轉 · 加密貨幣多空",
  "init": 10000.0,
- "equity": 7711.1,
- "day_ret": -0.013078000000000001,
- "total_ret": -0.22889032092076833,
+ "equity": 7627.74,
+ "day_ret": -0.01081,
+ "total_ret": -0.23722604076059728,
  "n_names": 35,
  "kind": "REBALANCE",
  "note": "",
  "inception": "2026-09-06",
  "positions": [
   {
-   "sym": "ALGO",
-   "notional": 771.8,
-   "side": "多"
-  },
-  {
-   "sym": "LTC",
-   "notional": -676.8,
-   "side": "空"
-  },
-  {
-   "sym": "APT",
-   "notional": -580.3,
-   "side": "空"
-  },
-  {
-   "sym": "INJ",
-   "notional": -570.1,
-   "side": "空"
-  },
-  {
-   "sym": "WLD",
-   "notional": -368.1,
+   "sym": "ENA",
+   "notional": -381.7,
    "side": "空"
   },
   {
    "sym": "APE",
-   "notional": 354.7,
-   "side": "多"
-  },
-  {
-   "sym": "BNB",
-   "notional": 345.5,
-   "side": "多"
-  },
-  {
-   "sym": "XLM",
-   "notional": 328.4,
-   "side": "多"
-  },
-  {
-   "sym": "DASH",
-   "notional": -318.4,
+   "notional": -381.7,
    "side": "空"
   },
   {
    "sym": "COMP",
-   "notional": 304.5,
+   "notional": 356.4,
    "side": "多"
-  },
-  {
-   "sym": "ZEC",
-   "notional": -293.5,
-   "side": "空"
-  },
-  {
-   "sym": "BCH",
-   "notional": 274.6,
-   "side": "多"
-  },
-  {
-   "sym": "ADA",
-   "notional": 257.1,
-   "side": "多"
-  },
-  {
-   "sym": "OP",
-   "notional": -246.4,
-   "side": "空"
-  },
-  {
-   "sym": "HBAR",
-   "notional": 225.8,
-   "side": "多"
-  },
-  {
-   "sym": "ARB",
-   "notional": 223.2,
-   "side": "多"
-  },
-  {
-   "sym": "LINK",
-   "notional": 222.5,
-   "side": "多"
-  },
-  {
-   "sym": "DOGE",
-   "notional": 189.1,
-   "side": "多"
-  },
-  {
-   "sym": "JUP",
-   "notional": -176.7,
-   "side": "空"
-  },
-  {
-   "sym": "ETC",
-   "notional": -144.4,
-   "side": "空"
   },
   {
    "sym": "PENDLE",
-   "notional": 133.9,
+   "notional": -287.4,
+   "side": "空"
+  },
+  {
+   "sym": "ZEC",
+   "notional": 241.9,
    "side": "多"
   },
   {
-   "sym": "SUI",
-   "notional": -111.5,
+   "sym": "ALGO",
+   "notional": 224.9,
+   "side": "多"
+  },
+  {
+   "sym": "INJ",
+   "notional": -208.6,
+   "side": "空"
+  },
+  {
+   "sym": "XLM",
+   "notional": -196.2,
    "side": "空"
   },
   {
    "sym": "ICP",
-   "notional": 94.0,
+   "notional": 187.2,
    "side": "多"
   },
   {
-   "sym": "AVAX",
-   "notional": -86.4,
-   "side": "空"
-  },
-  {
-   "sym": "TRX",
-   "notional": -71.5,
-   "side": "空"
-  },
-  {
-   "sym": "ENA",
-   "notional": -71.2,
-   "side": "空"
-  },
-  {
-   "sym": "AAVE",
-   "notional": -68.3,
-   "side": "空"
-  },
-  {
-   "sym": "XRP",
-   "notional": 52.9,
+   "sym": "DASH",
+   "notional": 178.3,
    "side": "多"
   },
   {
-   "sym": "SOL",
-   "notional": 41.6,
+   "sym": "ATOM",
+   "notional": 146.7,
    "side": "多"
   },
   {
-   "sym": "FIL",
-   "notional": 32.3,
+   "sym": "NEAR",
+   "notional": 127.2,
+   "side": "多"
+  },
+  {
+   "sym": "SUI",
+   "notional": 120.3,
+   "side": "多"
+  },
+  {
+   "sym": "HBAR",
+   "notional": 88.3,
    "side": "多"
   },
   {
    "sym": "POL",
-   "notional": -27.0,
+   "notional": -85.9,
+   "side": "空"
+  },
+  {
+   "sym": "WLD",
+   "notional": -79.1,
+   "side": "空"
+  },
+  {
+   "sym": "ADA",
+   "notional": -76.1,
    "side": "空"
   },
   {
    "sym": "DOT",
-   "notional": -21.9,
+   "notional": 74.1,
+   "side": "多"
+  },
+  {
+   "sym": "SOL",
+   "notional": -70.0,
+   "side": "空"
+  },
+  {
+   "sym": "APT",
+   "notional": -52.7,
+   "side": "空"
+  },
+  {
+   "sym": "LINK",
+   "notional": -51.5,
    "side": "空"
   },
   {
    "sym": "TIA",
-   "notional": -14.6,
+   "notional": 35.4,
+   "side": "多"
+  },
+  {
+   "sym": "AAVE",
+   "notional": 34.6,
+   "side": "多"
+  },
+  {
+   "sym": "BCH",
+   "notional": -30.9,
    "side": "空"
   },
   {
-   "sym": "NEAR",
-   "notional": -11.9,
-   "side": "空"
+   "sym": "LTC",
+   "notional": 27.0,
+   "side": "多"
+  },
+  {
+   "sym": "AVAX",
+   "notional": 25.4,
+   "side": "多"
+  },
+  {
+   "sym": "XRP",
+   "notional": 6.8,
+   "side": "多"
+  },
+  {
+   "sym": "ARB",
+   "notional": 6.8,
+   "side": "多"
+  },
+  {
+   "sym": "OP",
+   "notional": 6.8,
+   "side": "多"
+  },
+  {
+   "sym": "FIL",
+   "notional": 6.8,
+   "side": "多"
   },
   {
    "sym": "CRV",
-   "notional": 7.3,
+   "notional": 6.8,
+   "side": "多"
+  },
+  {
+   "sym": "JUP",
+   "notional": 6.8,
+   "side": "多"
+  },
+  {
+   "sym": "TRX",
+   "notional": -6.3,
+   "side": "空"
+  },
+  {
+   "sym": "DOGE",
+   "notional": -0.5,
+   "side": "空"
+  },
+  {
+   "sym": "BNB",
+   "notional": 0.4,
    "side": "多"
   }
  ],
@@ -558,6 +558,10 @@
   [
    "2026-12-08",
    7711.1
+  ],
+  [
+   "2026-12-09",
+   7627.74
   ]
  ]
 }
