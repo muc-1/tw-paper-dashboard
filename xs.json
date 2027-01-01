@@ -1,189 +1,189 @@
 {
- "updated": "2027-01-01 00:07 UTC",
+ "updated": "2027-01-01 01:07 UTC",
  "label": "XS 午夜反轉 · 加密貨幣多空",
  "init": 10000.0,
- "equity": 7282.86,
- "day_ret": -0.011011,
- "total_ret": -0.27171448207672644,
+ "equity": 7282.36,
+ "day_ret": -6.9e-05,
+ "total_ret": -0.2717644042009246,
  "n_names": 35,
  "kind": "REBALANCE",
  "note": "",
  "inception": "2026-09-06",
  "positions": [
   {
-   "sym": "TRX",
-   "notional": 724.8,
+   "sym": "WLD",
+   "notional": -729.1,
+   "side": "空"
+  },
+  {
+   "sym": "TIA",
+   "notional": -729.1,
+   "side": "空"
+  },
+  {
+   "sym": "ENJ",
+   "notional": 729.1,
+   "side": "多"
+  },
+  {
+   "sym": "RUNE",
+   "notional": 524.0,
+   "side": "多"
+  },
+  {
+   "sym": "ALGO",
+   "notional": 485.8,
    "side": "多"
   },
   {
    "sym": "ARB",
-   "notional": -449.9,
-   "side": "空"
-  },
-  {
-   "sym": "ALGO",
-   "notional": 416.2,
-   "side": "多"
-  },
-  {
-   "sym": "FIL",
-   "notional": 388.3,
-   "side": "多"
-  },
-  {
-   "sym": "ZEC",
-   "notional": -373.4,
-   "side": "空"
-  },
-  {
-   "sym": "PENDLE",
-   "notional": -356.8,
-   "side": "空"
-  },
-  {
-   "sym": "BCH",
-   "notional": -339.0,
-   "side": "空"
-  },
-  {
-   "sym": "NEAR",
-   "notional": 327.1,
-   "side": "多"
-  },
-  {
-   "sym": "DASH",
-   "notional": -324.7,
-   "side": "空"
-  },
-  {
-   "sym": "LINK",
-   "notional": -310.5,
-   "side": "空"
-  },
-  {
-   "sym": "WLD",
-   "notional": 305.5,
-   "side": "多"
-  },
-  {
-   "sym": "AVAX",
-   "notional": -271.4,
-   "side": "空"
-  },
-  {
-   "sym": "ADA",
-   "notional": -269.2,
-   "side": "空"
-  },
-  {
-   "sym": "SUI",
-   "notional": -220.4,
-   "side": "空"
-  },
-  {
-   "sym": "XRP",
-   "notional": 213.3,
-   "side": "多"
-  },
-  {
-   "sym": "TIA",
-   "notional": -211.7,
+   "notional": -368.6,
    "side": "空"
   },
   {
    "sym": "AAVE",
-   "notional": -197.6,
-   "side": "空"
-  },
-  {
-   "sym": "DOT",
-   "notional": 188.8,
+   "notional": 353.0,
    "side": "多"
   },
   {
-   "sym": "ZIL",
-   "notional": 167.8,
+   "sym": "ZEC",
+   "notional": 325.3,
    "side": "多"
-  },
-  {
-   "sym": "XLM",
-   "notional": -139.1,
-   "side": "空"
-  },
-  {
-   "sym": "ENA",
-   "notional": 136.2,
-   "side": "多"
-  },
-  {
-   "sym": "POL",
-   "notional": 128.4,
-   "side": "多"
-  },
-  {
-   "sym": "LTC",
-   "notional": 122.2,
-   "side": "多"
-  },
-  {
-   "sym": "BNB",
-   "notional": 109.1,
-   "side": "多"
-  },
-  {
-   "sym": "DOGE",
-   "notional": 87.3,
-   "side": "多"
-  },
-  {
-   "sym": "OP",
-   "notional": 73.0,
-   "side": "多"
-  },
-  {
-   "sym": "ENJ",
-   "notional": -70.6,
-   "side": "空"
   },
   {
    "sym": "ICP",
-   "notional": 69.9,
-   "side": "多"
+   "notional": -275.1,
+   "side": "空"
   },
   {
-   "sym": "SOL",
-   "notional": 67.0,
-   "side": "多"
-  },
-  {
-   "sym": "VET",
-   "notional": 66.9,
-   "side": "多"
-  },
-  {
-   "sym": "HBAR",
-   "notional": 53.7,
+   "sym": "BCH",
+   "notional": 228.8,
    "side": "多"
   },
   {
    "sym": "APT",
-   "notional": -39.1,
+   "notional": -226.9,
    "side": "空"
   },
   {
    "sym": "ETC",
-   "notional": -36.1,
+   "notional": 225.2,
+   "side": "多"
+  },
+  {
+   "sym": "ADA",
+   "notional": 204.8,
+   "side": "多"
+  },
+  {
+   "sym": "SOL",
+   "notional": -191.2,
    "side": "空"
+  },
+  {
+   "sym": "OP",
+   "notional": -186.9,
+   "side": "空"
+  },
+  {
+   "sym": "DASH",
+   "notional": -158.0,
+   "side": "空"
+  },
+  {
+   "sym": "FIL",
+   "notional": -151.5,
+   "side": "空"
+  },
+  {
+   "sym": "ATOM",
+   "notional": 144.6,
+   "side": "多"
+  },
+  {
+   "sym": "SUI",
+   "notional": -138.2,
+   "side": "空"
+  },
+  {
+   "sym": "XRP",
+   "notional": -121.9,
+   "side": "空"
+  },
+  {
+   "sym": "POL",
+   "notional": 102.3,
+   "side": "多"
+  },
+  {
+   "sym": "ENA",
+   "notional": 96.1,
+   "side": "多"
+  },
+  {
+   "sym": "VET",
+   "notional": -92.8,
+   "side": "空"
+  },
+  {
+   "sym": "XLM",
+   "notional": -74.9,
+   "side": "空"
+  },
+  {
+   "sym": "DOT",
+   "notional": -74.9,
+   "side": "空"
+  },
+  {
+   "sym": "LINK",
+   "notional": 66.2,
+   "side": "多"
+  },
+  {
+   "sym": "BNB",
+   "notional": -59.8,
+   "side": "空"
+  },
+  {
+   "sym": "HBAR",
+   "notional": 54.5,
+   "side": "多"
+  },
+  {
+   "sym": "NEAR",
+   "notional": -47.0,
+   "side": "空"
+  },
+  {
+   "sym": "DOGE",
+   "notional": 30.8,
+   "side": "多"
+  },
+  {
+   "sym": "LTC",
+   "notional": 29.6,
+   "side": "多"
+  },
+  {
+   "sym": "TRX",
+   "notional": 22.4,
+   "side": "多"
+  },
+  {
+   "sym": "CRV",
+   "notional": -19.6,
+   "side": "空"
+  },
+  {
+   "sym": "AVAX",
+   "notional": 13.6,
+   "side": "多"
   },
   {
    "sym": "INJ",
-   "notional": -34.7,
-   "side": "空"
-  },
-  {
-   "sym": "RUNE",
-   "notional": -1.3,
-   "side": "空"
+   "notional": 8.9,
+   "side": "多"
   }
  ],
  "equity_hist": [
@@ -650,6 +650,10 @@
   [
    "2026-12-31",
    7282.86
+  ],
+  [
+   "2027-01-01",
+   7282.36
   ]
  ]
 }
